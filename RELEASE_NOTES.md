@@ -50,6 +50,14 @@ kept in the French they were sent in, for the reason given above.
 
 ---
 
+## 0.17.11 — 2026-12-20
+> This update refreshes dependencies used by the desktop app and its local connector service.
+
+### Improvements & fixes
+- Updated libraries for local connections and refreshed the desktop build tools.
+
+---
+
 ## 0.17.10 — 2026-11-23
 > Setup makes sure your subscription app is signed in before you start.
 
