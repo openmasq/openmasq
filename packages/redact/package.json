@@ -103,7 +103,7 @@
   "devDependencies": {
     "@napi-rs/canvas": "1.0.11",
     "@openmasq/branding": "workspace:*",
-    "mammoth": "1.12.2",
+    "mammoth": "1.12.3",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "6.3.289",
     "tesseract2.js": "workspace:*",
